@@ -1,6 +1,22 @@
 {
   "events": [
     {
+      "title": "Menorah Lighting on the Promenade",
+      "date": "2026-12-05",
+      "time": "5:00 PM",
+      "place": "Third Street Promenade, 1400 block (between Santa Monica Blvd. and Broadway)",
+      "description": "Downtown Santa Monica has invited our congregation to light the menorah on the Third Street Promenade! Rabbi Shira Freidlin will light it on the second night of Hanukkah.\n\nThe more of us stand there together, the brighter our community shines. Free and open to everyone. Bring your family and friends.",
+      "listTitle": "",
+      "list": [],
+      "closing": "",
+      "buttonLabel": "Details and directions",
+      "buttonLink": "https://www.thesms.org/menorah-lighting.html",
+      "memberLogin": false,
+      "featured": true,
+      "photo": "photos/sms-menorah-lighting-2026.jpg",
+      "bannerPhoto": ""
+    },
+    {
       "title": "Shabbat Hanukkah Dinner",
       "date": "2026-12-11",
       "time": "Shabbat services 6:00 PM · Dinner approx. 7:00 PM",
