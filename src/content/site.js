@@ -77,6 +77,7 @@ export const SHULCLOUD_PAGES = {
   "/community": "https://www.thesms.org/events.html",
   "/join": "https://www.thesms.org/join.html",
   "/dedicate-a-siddur": "https://www.thesms.org/siddur.html",
+  "/menorah-lighting": "https://www.thesms.org/menorah-lighting.html",
   // Contact uses ShulCloud's own contact form on thesms.org.
   "/contact": "https://www.thesms.org/contact-us",
   // Older names for the same pages (the first ShulCloud embed codes use them).
