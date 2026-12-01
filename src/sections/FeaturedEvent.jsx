@@ -8,14 +8,26 @@ import { MemberLoginNote } from "../pages/EventsPage";
 // in src/content/data/events.json (Pages CMS → Events). It disappears on its
 // own the day after the event. If the event has a photo (the flyer), it shows
 // beside the text.
+// Several events can be promoted at once (Dec 2026: Menorah Lighting on
+// Dec 5 and the Hanukkah Dinner on Dec 11); the soonest one comes first.
 export function FeaturedEvent() {
-  const event = EVENT_LISTINGS.filter(
+  const events = EVENT_LISTINGS.filter(
     (e) => e.featured && !isPast(e.isoDate),
-  ).at(-1);
-  if (!event) return null;
+  ).reverse();
+  if (!events.length) return null;
+  return (
+    <>
+      {events.map((event, i) => (
+        <FeaturedBanner key={event.isoDate + event.title} event={event} first={i === 0} />
+      ))}
+    </>
+  );
+}
+
+function FeaturedBanner({ event, first }) {
   return (
     <section
-      id="featured-event"
+      id={first ? "featured-event" : undefined}
       className="relative bg-[var(--color-sand)] overflow-hidden"
     >
       <div className="container relative py-12 md:py-16">

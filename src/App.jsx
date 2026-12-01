@@ -12,6 +12,7 @@ import { JoinPage } from "./pages/JoinPage";
 import { NotFound } from "./pages/NotFound";
 import { RabbiPage } from "./pages/RabbiPage";
 import { SiddurPage } from "./pages/SiddurPage";
+import { MenorahLightingPage } from "./pages/MenorahLightingPage";
 import { ReviewNotes } from "./pages/ReviewNotes";
 import { WorshipPage } from "./pages/WorshipPage";
 
@@ -55,6 +56,7 @@ function Router() {
       <Route path="/membership" component={JoinPage} />
       <Route path="/join" component={JoinPage} />
       <Route path="/contact" component={ContactPage} />
+      <Route path="/menorah-lighting" component={MenorahLightingPage} />
       <Route path="/dedicate-a-siddur" component={SiddurPage} />
       <Route path="/siddur" component={SiddurPage} />
       <Route path="/concept-b" component={Home} />
