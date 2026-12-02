@@ -1,8 +1,18 @@
-import { ArrowRight, HeartHandshake } from "lucide-react";
+import { ArrowRight, BookOpen, Flame, HeartHandshake, Wine } from "lucide-react";
 import { SmartLink } from "../components/SmartLink";
 import { ScrollMark } from "../components/ScrollMark";
 import { WaveDivider } from "../components/WaveDivider";
 import { LINKS } from "../content/site";
+
+// Smaller gifts with a personal meaning (Dec 2026). People who scroll to the
+// Tzedakah Box already want to give, so these sit right under the buttons.
+const OTHER_WAYS = [
+  { label: "Remember a loved one (Yahrzeit)", href: LINKS.yahrzeit, icon: Flame },
+  { label: "Sponsor an Oneg after Shabbat", href: LINKS.oneg, icon: Wine },
+  { label: "Dedicate a Siddur", href: "/dedicate-a-siddur", icon: BookOpen, internal: true },
+];
+const otherLink =
+  "inline-flex items-center gap-2.5 text-white/90 font-semibold hover:text-[var(--color-cyan-light)] transition-colors";
 
 export function Donate() {
   return (
@@ -90,6 +100,28 @@ export function Donate() {
                 >
                   Already a member? Log in
                 </a>
+                <div className="mt-2 border-t border-white/15 pt-5">
+                  <p className="text-white/70 text-[0.95rem] font-semibold uppercase tracking-[0.12em] mb-3 text-center lg:text-left">
+                    Other ways to give
+                  </p>
+                  <ul className="space-y-2.5 text-[1.08rem]">
+                    {OTHER_WAYS.map((w) => (
+                      <li key={w.label}>
+                        {w.internal ? (
+                          <SmartLink href={w.href} className={otherLink}>
+                            <w.icon className="h-5 w-5 shrink-0 text-[var(--color-turquoise)]" />
+                            {w.label}
+                          </SmartLink>
+                        ) : (
+                          <a href={w.href} target="_top" className={otherLink}>
+                            <w.icon className="h-5 w-5 shrink-0 text-[var(--color-turquoise)]" />
+                            {w.label}
+                          </a>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </div>
           </div>

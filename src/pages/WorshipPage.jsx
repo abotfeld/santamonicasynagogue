@@ -103,6 +103,17 @@ export function WorshipPage({ section }) {
                 -- J.F.
               </figcaption>
             </figure>
+            <p className={`${body} mb-7`}>
+              After services we gather for the Oneg.{" "}
+              <a
+                href={LINKS.oneg}
+                target="_top"
+                className="font-semibold text-[var(--color-turquoise-deep)] underline underline-offset-4"
+              >
+                Sponsor an Oneg
+              </a>{" "}
+              to celebrate a simcha or honor someone you love.
+            </p>
             <a
               href={OUTSIDE_LINKS.sermonsPlaylists}
               target="_blank"
