@@ -148,7 +148,17 @@ export function MenorahLightingPage() {
 
       <section className="relative bg-[var(--color-sand)]">
         <div className="container relative py-14 md:py-18">
-          <div className="mx-auto max-w-3xl">
+          <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 items-start [&>*]:min-w-0">
+            <figure className="sms-reveal mx-auto w-full max-w-[26rem] lg:sticky lg:top-28">
+              <img
+                src="/photos/sms-menorah-lighting-2026.jpg"
+                alt="Flyer: Menorah Lighting with Rabbi Shira Freidlin, Saturday, December 5, 5:00 PM, Third Street Promenade, 1400 block between Santa Monica Blvd. and Broadway. Bring family and friends. All are welcome."
+                width="1000"
+                height="1294"
+                className="w-full h-auto rounded-[0.8rem] shadow-[0_24px_50px_-24px_rgba(11,58,91,0.45)]"
+                loading="lazy"
+              />
+            </figure>
 
             <div className="space-y-12">
               <div className="sms-reveal">
