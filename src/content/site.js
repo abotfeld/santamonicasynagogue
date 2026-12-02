@@ -45,6 +45,10 @@ export const LINKS = {
   newMemberIntake: settings.links.newMemberIntake,
   calendar: settings.links.calendar,
   dedicateSiddur: settings.links.dedicateSiddur,
+  // One form for Yahrzeit donations and Oneg sponsorship (Dec 2026).
+  // "?type=oneg" opens it with the Oneg box already checked.
+  yahrzeit: settings.links.yahrzeitOneg,
+  oneg: settings.links.yahrzeitOneg + "?type=oneg",
 };
 
 // Menu bar and footer "Explore" links. Paths starting with "/" are pages on

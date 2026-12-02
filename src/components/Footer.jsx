@@ -87,6 +87,23 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href={LINKS.yahrzeit}
+                  target="_top"
+                  className="hover:text-[var(--color-cyan-light)] transition-colors"
+                >
+                  Yahrzeit &amp; Oneg
+                </a>
+              </li>
+              <li>
+                <SmartLink
+                  href="/dedicate-a-siddur"
+                  className="hover:text-[var(--color-cyan-light)] transition-colors"
+                >
+                  Dedicate a Siddur
+                </SmartLink>
+              </li>
+              <li>
+                <a
                   href="https://www.thesms.org/form/2026-hanukkah-celebration"
                   target="_blank"
                   rel="noreferrer"

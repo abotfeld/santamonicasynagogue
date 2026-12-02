@@ -13,6 +13,7 @@ import { Faq } from "../sections/Faq";
 import { FeaturedEvent } from "../sections/FeaturedEvent";
 import { HeroCollage } from "../sections/HeroCollage";
 import { ShabbatBand } from "../sections/ShabbatBand";
+import { SiddurFeature } from "../sections/SiddurFeature";
 import { SpecialVideo } from "../sections/SpecialVideo";
 import { Testimonials } from "../sections/Testimonials";
 
@@ -44,6 +45,7 @@ export function Home() {
         <HeroCollage />
         <ShabbatBand />
         <FeaturedEvent />
+        <SiddurFeature />
         <Explore />
         <Faq />
         <BackToTop />
