@@ -12,7 +12,7 @@
       "buttonLabel": "Details and directions",
       "buttonLink": "https://www.thesms.org/menorah-lighting.html",
       "memberLogin": false,
-      "featured": true,
+      "featured": false,
       "photo": "photos/sms-menorah-lighting-2026.jpg",
       "bannerPhoto": ""
     },
@@ -28,7 +28,7 @@
       "buttonLabel": "Register and pay",
       "buttonLink": "https://www.thesms.org/form/2026-hanukkah-celebration",
       "memberLogin": true,
-      "featured": true,
+      "featured": false,
       "photo": "",
       "bannerPhoto": "photos/sms-menorahs-wide.jpg"
     }

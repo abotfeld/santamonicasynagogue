@@ -104,16 +104,6 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.thesms.org/form/2026-hanukkah-celebration"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="hover:text-[var(--color-cyan-light)] transition-colors"
-                >
-                  Hanukkah Dinner
-                </a>
-              </li>
-              <li>
-                <a
                   href={LINKS.login}
                   target="_blank"
                   rel="noreferrer"
