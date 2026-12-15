@@ -246,7 +246,22 @@ export function ClubsSections() {
                   position="50% 35%"
                 />
               )}
-              <article className="sms-reveal sms-plain-card sms-plain-card-accent rounded-[1.35rem] p-7">
+              <article className="sms-reveal sms-plain-card sms-plain-card-accent flow-root rounded-[1.35rem] p-7">
+                {BOOK_CLUB.pickCover && (
+                  <a
+                    href={BOOK_CLUB.pickLink}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="float-right ml-5 mb-3 block w-28 sm:w-32"
+                  >
+                    <img
+                      src={BOOK_CLUB.pickCover}
+                      alt={`Cover of ${BOOK_CLUB.pickTitle}`}
+                      loading="lazy"
+                      className="w-full rounded-md shadow-[0_10px_24px_-10px_rgba(16,42,67,0.45)]"
+                    />
+                  </a>
+                )}
                 <p className="sms-eyebrow mb-2">{BOOK_CLUB.pickMonth}</p>
                 <h3 className="font-[family-name:var(--font-display)] text-[1.6rem] font-semibold text-[var(--color-pacific)] mb-3">
                   <a
